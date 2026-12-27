@@ -1,0 +1,4 @@
+interface:
+  display_name: "服装电商商品套图"
+  short_description: "从实物图和吊牌制作七类服装商品图，核对版型、角标与多色交付清单"
+  default_prompt: "使用 $apparel-product-images 按实物图和吊牌为两个颜色分别做 234567 套图，模特图要有自然侧光。"
